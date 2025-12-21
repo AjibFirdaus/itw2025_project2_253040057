@@ -1,0 +1,17 @@
+User-agent: *
+
+Allow: /
+
+Allow: /*.css
+Allow: /*.js
+Allow: /*.png
+Allow: /*.jpg
+Allow: /*.jpeg
+Allow: /*.webp
+Allow: /*.svg
+Allow: /*.gif
+
+Crawl-delay: 1
+
+# Sitemaps
+Sitemap: https://flomire.com/sitemap.xml
