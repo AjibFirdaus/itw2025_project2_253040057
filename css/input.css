@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  /* Warna */
+  --color-rose-red: #C41E3A;
+
+  /* Font */
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Montserrat", sans-serif;
+}
